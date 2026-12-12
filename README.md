@@ -1,4 +1,4 @@
-# Aryan Buha | Software Engineer & AI Systems Architect 🚀
+# Aryan Buha | Software Engineer & AI System Architect 🚀
 
 <div align="center">
 
